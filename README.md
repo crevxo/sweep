@@ -8,14 +8,14 @@ CleanMyMac, which charges a subscription for the same handful of checks.
 Seven scans, each showing what it found so you can untick anything you want to
 keep before a single file is removed.
 
-- **Smart Care** — every check below in one pass.
-- **Cleanup** — caches, logs and build leftovers you'll never miss.
-- **Performance** — things launching at login behind your back.
-- **Applications** — which apps are biggest, and removing them cleanly: the app
+- **Smart Care** -- every check below in one pass.
+- **Cleanup** -- caches, logs and build leftovers you'll never miss.
+- **Performance** -- things launching at login behind your back.
+- **Applications** -- which apps are biggest, and removing them cleanly: the app
   plus the support files, caches and preferences it leaves behind.
-- **Duplicates** — the same file saved four times, matched byte for byte.
-- **My Clutter** — huge, forgotten files in your home folder.
-- **Space Lens** — walk the drive folder by folder and see where it all went.
+- **Duplicates** -- the same file saved four times, matched byte for byte.
+- **My Clutter** -- huge, forgotten files in your home folder.
+- **Space Lens** -- walk the drive folder by folder and see where it all went.
 
 **My Activity** logs everything Sweep has cleared and how the Mac is doing now.
 
@@ -29,7 +29,7 @@ watches memory pressure and warns you when the Mac starts swapping hard.
 ## Safety
 
 Nothing is deleted without being shown to you first. A built-in safety list
-keeps Sweep away from files that look like junk but aren't — active app data,
+keeps Sweep away from files that look like junk but aren't -- active app data,
 anything inside a running app, and system paths that should never be touched.
 
 ## Permissions
