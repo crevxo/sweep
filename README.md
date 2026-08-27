@@ -4,17 +4,17 @@ A disk cleaner and Mac health monitor for macOS.
 
 ## What it does
 
-Seven scans, each showing what it found so you can untick anything you want to
-keep before a single file is removed.
+Seven scans show what they found before Sweep removes anything. Untick whatever
+you want to keep.
 
-- **Smart Care** -- every check below in one pass.
-- **Cleanup** -- caches, logs and build leftovers you'll never miss.
-- **Performance** -- things launching at login behind your back.
-- **Applications** -- which apps are biggest, and removing them cleanly: the app
+- **Smart Care:** Every check below in one pass.
+- **Cleanup:** Caches, logs and build leftovers you will not miss.
+- **Performance:** Apps and agents that launch at login.
+- **Applications:** Shows which apps are biggest and removes the app
   plus the support files, caches and preferences it leaves behind.
-- **Duplicates** -- the same file saved four times, matched byte for byte.
-- **My Clutter** -- huge, forgotten files in your home folder.
-- **Space Lens** -- walk the drive folder by folder and see where it all went.
+- **Duplicates:** Finds exact copies and visually similar images.
+- **My Clutter:** Finds large, forgotten files in your home folder.
+- **Space Lens:** Walks your drive folder by folder and shows what uses the space.
 
 **My Activity** logs everything Sweep has cleared and how the Mac is doing now.
 
@@ -28,7 +28,7 @@ watches memory pressure and warns you when the Mac starts swapping hard.
 ## Safety
 
 Nothing is deleted without being shown to you first. A built-in safety list
-keeps Sweep away from files that look like junk but aren't -- active app data,
+keeps Sweep away from files that look like junk but are not, including active app data,
 anything inside a running app, and system paths that should never be touched.
 
 ## Permissions
@@ -58,7 +58,8 @@ app opens normally for good.
 
 ## Updates
 
-Sweep does not update itself. Watch this repo to hear when a new version lands.
+Sweep checks this repository for updates when it opens. It asks before
+downloading or installing anything.
 
 ## Source
 
