@@ -38,8 +38,9 @@ folders. Without it the scans still run, but see much less.
 
 ## Installing
 
-Download the zip from the [**Releases page**](../../releases/latest), unzip it,
-and drag **Sweep.app** into your Applications folder.
+Download **Sweep.dmg** from the [**Releases page**](../../releases/latest), open
+it, and drag **Sweep** into Applications. If you open Sweep from somewhere else,
+it offers to move itself there.
 
 macOS will then refuse to open it, most likely claiming the app **"is damaged
 and can't be opened."** It isn't damaged. That is what macOS says about any app
@@ -54,7 +55,7 @@ That removes the "downloaded from the internet" flag. It's a standard macOS
 command and worth looking up rather than taking my word for it. After that the
 app opens normally for good.
 
-**Apple silicon only** (M1/M2/M3/M4). It will not run on an Intel Mac.
+**Apple silicon only** (M1/M2/M3/M4), macOS 14 Sonoma or later. It will not run on an Intel Mac.
 
 ## Updates
 
