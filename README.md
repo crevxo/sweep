@@ -27,9 +27,8 @@ watches memory pressure and warns you when the Mac starts swapping hard.
 
 ## Safety
 
-Nothing is deleted without being shown to you first. A built-in safety list
-keeps Sweep away from files that look like junk but are not, including active app data,
-anything inside a running app, and system paths that should never be touched.
+A built-in safety list keeps Sweep away from active app data, anything inside
+a running app, and system paths.
 
 ## Permissions
 
@@ -51,16 +50,14 @@ in Terminal:
 xattr -dr com.apple.quarantine /Applications/Sweep.app
 ```
 
-That removes the "downloaded from the internet" flag. It's a standard macOS
-command and worth looking up rather than taking my word for it. After that the
-app opens normally for good.
+That removes the "downloaded from the internet" flag. After that the app opens
+normally.
 
 **Apple silicon only** (M1/M2/M3/M4), macOS 14 Sonoma or later. It will not run on an Intel Mac.
 
 ## Updates
 
-Sweep checks this repository for updates when it opens. It asks before
-downloading or installing anything.
+Sweep checks this repository for updates when it opens.
 
 ## Source
 
