@@ -32,14 +32,18 @@ a running app, and system paths.
 
 ## Permissions
 
-Full Disk Access, so Sweep can measure and clean caches across your Library
-folders. Without it the scans still run, but see much less.
+On first launch, choose which permissions to grant. You can skip any of them
+and return later in **My Activity → Settings**.
+
+- **Full Disk Access** lets Sweep check more caches in your Library.
+- **Desktop, Documents & Downloads** lets Sweep find large files, duplicates and old downloads in those folders.
+- **Automation** lets Sweep check login items through System Events.
 
 ## Installing
 
 Download **Sweep.dmg** from the [**Releases page**](../../releases/latest), open
-it, and drag **Sweep** into Applications. If you open Sweep from somewhere else,
-it offers to move itself there.
+it, and drag **Sweep** into Applications. Eject the disk image, then open
+**Sweep** from Applications.
 
 macOS will then refuse to open it, most likely claiming the app **"is damaged
 and can't be opened."** It isn't damaged. That is what macOS says about any app
