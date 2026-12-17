@@ -41,23 +41,26 @@ and return later in **My Activity → Settings**.
 
 ## Installing
 
+Requires Apple silicon and macOS 14 Sonoma or later.
+
 Download **Sweep.dmg** from the [**Releases page**](../../releases/latest), open
-it, and drag **Sweep** into Applications. Eject the disk image, then open
-**Sweep** from Applications.
+it, and drag **Sweep** into Applications. Open
+**Sweep** from Applications. Eject the disk image once Sweep opens.
 
-macOS will then refuse to open it, most likely claiming the app **"is damaged
-and can't be opened."** It isn't damaged. That is what macOS says about any app
-not signed with a paid Apple developer certificate. To clear it, run this once
-in Terminal:
+### If Apple can’t verify Sweep
 
-```
-xattr -dr com.apple.quarantine /Applications/Sweep.app
-```
+Sweep hasn’t been notarized by Apple. Only continue if you trust the download
+and are confident it hasn’t been modified.
 
-That removes the "downloaded from the internet" flag. After that the app opens
-normally.
+1. Open **Sweep** from Applications, then dismiss the verification alert.
+2. Go to **System Settings → Privacy & Security** and scroll down to **Security**.
+3. Click **Open Anyway** beside Sweep and confirm.
 
-**Apple silicon only** (M1/M2/M3/M4), macOS 14 Sonoma or later. It will not run on an Intel Mac.
+The button appears for about an hour after a blocked launch. If it’s missing,
+try opening Sweep again. On managed Macs, contact your administrator.
+
+**Stop if macOS says the app is damaged or will harm your Mac.**
+See [Apple’s guide to these warnings](https://support.apple.com/en-us/102445).
 
 ## Updates
 
